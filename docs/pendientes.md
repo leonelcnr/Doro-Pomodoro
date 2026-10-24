@@ -16,7 +16,11 @@ en los docs de `docs/rediseno/`. Al cerrar un punto: tacharlo y anotar fecha y c
 
 ## P1 · Cerrar el deploy
 
-2. **Migraciones que esperaban al deploy** (el frontend nuevo ya está en producción).
+2. ~~**Migraciones que esperaban al deploy**~~ ✅ verificado el 2026-10-24: las dos
+   (`20261015120000` y `20261015130000`) figuran aplicadas en producción, `calendar_events`
+   ya no existe y el front no manda `p_max_uses`. Se borró el borrador viejo
+   `20261008120000_borrar_calendar_events.sql`, que duplicaba la primera.
+   (el frontend nuevo ya está en producción).
    ✍️ 2026-10-15: escritas y probadas en un Postgres local, **sin aplicar en producción**.
    2026-10-18: intento de aplicar la primera desde la sesión de Claude: las escrituras
    por el MCP de Supabase se cortan a los 60 s sin llegar a la base (las lecturas andan)

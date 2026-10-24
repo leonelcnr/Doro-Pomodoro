@@ -13,7 +13,7 @@ de lo que sigue. Cada punto se tacha o se marca ✅ al cerrarse, con la fecha.
 
 | # | Qué | Estado |
 |---|---|---|
-| 0.1 | Migración 2: `supabase/migrations/20261008120000_borrar_calendar_events.sql` (`fusionar_anonimo` sin la tabla + `drop table calendar_events`). El front sin Calendario ya está desplegado, así que se puede aplicar. | Archivo escrito, sin commitear ni aplicar |
+| 0.1 | Migración 2: `drop table calendar_events` y `fusionar_anonimo` sin la tabla. Salió en `20261015120000_borrar_calendario_y_topes.sql` (junto con los topes de las invitaciones). | ✅ 2026-10-15 (verificado en la base el 2026-10-24) |
 | 0.2 | Probar el login con un proveedor real (Google, GitHub, Discord) en producción. | Pendiente |
 | 0.3 | Avisos del navegador en el detalle de Tareas (Fase B de `docs/rediseno/tareas-datos.md`). | A medias |
 | 0.4 | La rama `refactor/home-auditoria-diseno` ya cumplió: lo próximo va en ramas nuevas desde `main`. | — |
