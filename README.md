@@ -58,3 +58,15 @@ Desde el navegador podés abrir una **ventana emergente (popup)** con acceso rá
 | Estado      | Zustand                                 |
 | Deploy      | Vercel                                  |
 
+
+---
+
+## Créditos
+
+Los sonidos ambientales de `public/sounds/` vienen de [Pixabay](https://pixabay.com/sound-effects/) (bajo la [Pixabay Content License](https://pixabay.com/service/license-summary/)) y de [Freesound](https://freesound.org/) (bajo la licencia Creative Commons de cada sonido).
+
+## Licencia
+
+Copyright © 2026 Leonel Jeremias Canario.
+
+El código se distribuye bajo la [GNU Affero General Public License v3.0](LICENSE) o posterior. Si modificás Doro y lo ofrecés como servicio en la web, tenés que publicar el código fuente de tu versión bajo la misma licencia. Los sonidos mantienen sus propias licencias (ver [Créditos](#créditos)).
